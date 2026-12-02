@@ -3,32 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>مبدل نرخ ارز</title>
+    <title>فروشگاه آنلاین تکنولوژی | Tech Shop</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h2>مبدل نرخ ارز</h2>
-        <div class="input-group">
-            <label>مبلغ:</label>
-            <input type="number" id="amount" value="100" min="1">
+    <header>
+        <h1>فروشگاه دیجیتال نقیب</h1>
+        <div class="cart-badge">
+            🛒 سبد خرید: <span id="cart-count">0</span> کالا
         </div>
-        <div class="selectors">
-            <select id="from-currency">
-                <option value="USD" selected>دالر آمریکا (USD)</option>
-                <option value="EUR">یورو (EUR)</option>
-                <option value="AFN">افغانی (AFN)</option>
-            </select>
-            <span>به</span>
-            <select id="to-currency">
-                <option value="AFN" selected>افغانی (AFN)</option>
-                <option value="USD">دالر آمریکا (USD)</option>
-                <option value="EUR">یورو (EUR)</option>
-            </select>
-        </div>
-        <button id="convert-btn">تبدیل کن</button>
-        <h3 id="result">نتیجه اینجا نمایش داده می‌شود</h3>
+    </header>
+
+    <div class="main-container">
+        <!-- بخش نمایش محصولات -->
+        <section class="products-section">
+            <h2>محصولات ویژه</h2>
+            <div id="products-list" class="products-grid">
+                <!-- محصولات توسط جاوااسکریپت اینجا ساخته می‌شوند -->
+            </div>
+        </section>
+
+        <!-- بخش سبد خرید -->
+        <aside class="cart-section">
+            <h2>سبد خرید شما</h2>
+            <ul id="cart-items">
+                <li class="empty-msg">سبد خرید خالی است</li>
+            </ul>
+            <div class="cart-total">
+                <strong>مجموع کل:</strong>
+                <span id="total-price">0</span> افغانی
+            </div>
+            <button id="checkout-btn" class="checkout-btn">ثبت نهایی سفارش</button>
+        </aside>
     </div>
+
     <script src="script.js"></script>
 </body>
 </html>
