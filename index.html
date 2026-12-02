@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مبدل نرخ ارز</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>مبدل نرخ ارز</h2>
+        <div class="input-group">
+            <label>مبلغ:</label>
+            <input type="number" id="amount" value="100" min="1">
+        </div>
+        <div class="selectors">
+            <select id="from-currency">
+                <option value="USD" selected>دالر آمریکا (USD)</option>
+                <option value="EUR">یورو (EUR)</option>
+                <option value="AFN">افغانی (AFN)</option>
+            </select>
+            <span>به</span>
+            <select id="to-currency">
+                <option value="AFN" selected>افغانی (AFN)</option>
+                <option value="USD">دالر آمریکا (USD)</option>
+                <option value="EUR">یورو (EUR)</option>
+            </select>
+        </div>
+        <button id="convert-btn">تبدیل کن</button>
+        <h3 id="result">نتیجه اینجا نمایش داده می‌شود</h3>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
